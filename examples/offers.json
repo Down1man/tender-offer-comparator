@@ -1,0 +1,8 @@
+{
+  "offers": [
+    {"supplier": "Supplier A", "price": 100000, "delivery_time": 30, "warranty": 12},
+    {"supplier": "Supplier B", "price": 95000, "delivery_time": 25, "warranty": 24},
+    {"supplier": "Supplier C", "price": 110000, "delivery_time": 20, "warranty": 18}
+  ],
+  "weights": {"price": 0.6, "delivery_time": 0.2, "warranty": 0.2}
+}
